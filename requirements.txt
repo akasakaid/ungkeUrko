@@ -1,0 +1,3 @@
+httpx[socks]
+python-dotenv
+python-chess
